@@ -1,0 +1,10 @@
+{
+  "experiment": "cnn_plain",
+  "best_epoch": 15,
+  "accuracy": 0.9595368367476779,
+  "macro_precision": 0.9599038426925296,
+  "macro_recall": 0.9446999081882803,
+  "macro_f1": 0.950740459274566,
+  "total_seconds": 599.5669421999992,
+  "model_file": "cnn_plain.pt"
+}
