@@ -1,0 +1,12 @@
+{
+  "validation_metrics": {
+    "Accuracy": 0.8110446621707597,
+    "Macro Precision": 0.8034171707487987,
+    "Macro Recall": 0.7890604717672767,
+    "Macro F1": 0.7888803915067691
+  },
+  "training_seconds": 32.148583000000144,
+  "batch_prediction_seconds": 0.018328500000279746,
+  "train_images": 31320,
+  "validation_images": 7859
+}
