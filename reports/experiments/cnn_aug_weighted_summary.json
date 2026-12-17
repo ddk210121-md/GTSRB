@@ -1,0 +1,10 @@
+{
+  "experiment": "cnn_aug_weighted",
+  "best_epoch": 15,
+  "accuracy": 0.9124570556050388,
+  "macro_precision": 0.9044732686457553,
+  "macro_recall": 0.9117413803354961,
+  "macro_f1": 0.9040363518022534,
+  "total_seconds": 1724.7273504999994,
+  "model_file": "cnn_aug_weighted.pt"
+}
